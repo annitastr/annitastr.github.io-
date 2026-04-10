@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>I.E BARRIO SAN NICOLÁS - Historia</title>
+    <link rel="stylesheet" type="text/css" href="../pag.css">
+</head>
+
+<body>
+
+
+<header>
+    <img src="../../img/I.E.Barrio_San_Nicolas.png" alt="Escudo" class="logo">
+    <h1>I.E BARRIO SAN NICOLÁS</h1>
+</header>
+
+
+<div class="sidebar">
+    <h2>Historia</h2>
+    <hr>
+    <ul>
+        <li><a href="../pag.html">Inicio</a></li>
+        <li><a href="historia.html" class="active">Historia</a></li>
+        <li><a href="../Directivos/di.html">Directivos</a></li>
+        <li><a href="../Docentes/d.html">Docentes</a></li>
+    </ul>
+</div>
+
+
+<div class="contenido">
+    <h1>Nuestra Historia</h1>
+
+    <div class="seccion">
+        <p>La institución educativa Barrio San Nicolás fue aprobada por la Secretaría de Educación el 4 de diciembre de 2015, abriendo sus puertas a la comunidad educativa el 10 de enero de 2017, brindando educación desde transición hasta undécimo grado.</p>
+
+        <p>Se inicia el proceso formativo con 20 grupos, 646 estudiantes, 24 docentes, 1 coordinador, 1 rector, 1 secretaria y 1 orientadora escolar (psicóloga).</p>
+
+        <p>La institución participa activamente en el proceso FEP (Fortalecimiento de la Educación Pública) de la Secretaría de Educación.</p>
+
+        <h4>IDENTIFICACIÓN ACTUAL DE LA INSTITUCIÓN</h4>
+        <p><strong>Territorial:</strong> Municipio de Medellín</p>
+        <p><strong>Email:</strong> iebarriosannicolas@gmail.com</p>
+        <p><strong>Resolución:</strong> N° 014911 4 de diciembre de 2015</p>
+        <p><strong>Código DANE:</strong> 105001026671</p>
+    </div>
+
+   
+    <div class="slider">
+        <img src="../../img/11.jpg" class="slide active" alt="Historia 1">
+        <img src="../../img/img.jpeg" class="slide" alt="Historia 2">
+        <img src="../../img/img3.jpeg" class="slide" alt="Historia 3">
+        <button class="prev">&#10094;</button>
+        <button class="next">&#10095;</button>
+    </div>
+</div>
+
+
+<footer>
+    <p>Creado por: TU NOMBRE</p>
+</footer>
+
+
+<script>
+let index = 0;
+const slides = document.querySelectorAll('.slide');
+const next = document.querySelector('.next');
+const prev = document.querySelector('.prev');
+
+function showSlide(i) {
+    slides.forEach(s => s.classList.remove('active'));
+    slides[i].classList.add('active');
+}
+
+next.addEventListener('click', () => {
+    index = (index + 1) % slides.length;
+    showSlide(index);
+});
+
+prev.addEventListener('click', () => {
+    index = (index - 1 + slides.length) % slides.length;
+    showSlide(index);
+});
+
+
+setInterval(() => {
+    index = (index + 1) % slides.length;
+    showSlide(index);
+}, 5000);
+</script>
+
+</body>
+</html>
